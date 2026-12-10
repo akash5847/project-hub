@@ -9,7 +9,7 @@ const PROJECTS = [
     description:
       "Full-stack task manager with user authentication (Login/Signup), tag-based organization, calendar scheduling, and task completion tracking.",
     tech: ["React", "Firebase Auth", "Firestore", "Netlify"],
-    liveUrl: "https://gregarious-cassata-2efed0.netlify.app/",
+    liveUrl: "https://akash-todos.netlify.app/",
   },
   // 👇 Future me naya project aaye toh bas upar wala object copy-paste karke niche add kar dena
 ];
